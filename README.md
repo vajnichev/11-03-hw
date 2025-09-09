@@ -6,6 +6,7 @@
 
 *Приведите скриншот команды 'curl -X GET 'localhost:9200/_cluster/health?pretty', сделанной на сервере с установленным Elasticsearch. Где будет виден нестандартный cluster_name*.
 
+![png](https://github.com/vajnichev/11-03-hw/blob/main/img/11.3.1.png)
 
 ---
 
@@ -15,6 +16,8 @@
 
 *Приведите скриншот интерфейса Kibana на странице http://<ip вашего сервера>:5601/app/dev_tools#/console, где будет выполнен запрос GET /_cluster/health?pretty*.
 
+![png](https://github.com/vajnichev/11-03-hw/blob/main/img/11.3.2.png)
+
 ---
 
 ### Задание 3. Logstash
@@ -22,6 +25,8 @@
 Установите и запустите Logstash и Nginx. С помощью Logstash отправьте access-лог Nginx в Elasticsearch. 
 
 *Приведите скриншот интерфейса Kibana, на котором видны логи Nginx.*
+
+![png](https://github.com/vajnichev/11-03-hw/blob/main/img/11.3.4.png)
 
 ---
 
@@ -31,6 +36,7 @@
 
 *Приведите скриншот интерфейса Kibana, на котором видны логи Nginx, которые были отправлены через Filebeat.*
 
+![png](https://github.com/vajnichev/11-03-hw/blob/main/img/11.3.4.png)
 
 ## Дополнительные задания (со звёздочкой*)
 Эти задания дополнительные, то есть не обязательные к выполнению, и никак не повлияют на получение вами зачёта по этому домашнему заданию. Вы можете их выполнить, если хотите глубже шире разобраться в материале.
